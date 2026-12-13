@@ -9,8 +9,8 @@ from pathlib import Path
 
 FRAGMENTS = {
     "greeting": "Morning, love:",
-    "kindness": "coffee's on, you're gorgeous,",
-    "detail": "toothpaste chin and all.",
+    "kindness": "coffee's on and you're gorgeous,",
+    "detail": "even with toothpaste on your chin.",
     "confession": "P.S. I used your towel. Sorry.",
 }
 
