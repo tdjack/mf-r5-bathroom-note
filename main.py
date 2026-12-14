@@ -1,4 +1,6 @@
 """Fragment composer: a mirror note assembled from voice fragments.
+Coordinator revision: the towel confession stays last — it is the laugh
+the compliment sets up, and a mirror note should end on the laugh.
 
 Architecture: greeting + compliment + specific detail + confession,
 joined deterministically and validated as a single short line.
